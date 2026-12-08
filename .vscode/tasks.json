@@ -1,0 +1,113 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ЛР 1 • Биквадратное уравнение",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "-c",
+        "for solver in proc oop func; do python3 lab1/biquadratic_$solver.py 1 -5 4 || exit; done"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "ЛР 2 • Фигуры и тесты",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "-c",
+        "cd lab2 && .venv/bin/python main.py && .venv/bin/python -m unittest -v lab_python_oop.test_figures"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "ЛР 3 • Семь задач",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "-c",
+        "cd lab3 && for task in field gen_random unique sort print_result cm_timer; do printf '\\n%s\\n' \"$task\"; python3 -m lab_python_fp.$task || exit; done && python3 -m lab_python_fp.process_data data_demo.json"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "ЛР 4 • F#",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "-c",
+        "dotnet run --project lab4/Lab4.fsproj"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "ЛР 5 • unittest и Behave",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "-c",
+        "python3 -m unittest -v lab5.test_field && python3 -m behave --no-color --format progress lab5/features"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "ЛР 6 • Rust и тесты",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "-c",
+        "cd lab6 && cargo run --quiet -- 1 -5 4 && cargo run --quiet -- 1 0 4 && cargo test --quiet"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true,
+        "panel": "dedicated"
+      }
+    }
+  ]
+}

@@ -1,2 +1,6 @@
 .venv/
 __pycache__/
+/lab3/data_light.json
+/lab4/bin/
+/lab4/obj/
+/lab6/target/
