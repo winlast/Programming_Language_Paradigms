@@ -14,14 +14,14 @@
 | | |
 |---|---|
 | **Выполнил** | Синявский Станислав, группа ИУ5-31Б |
-| **Проверил** | Гапанюк Ю.Е. |
+| **Преподаватели** | Гапанюк Ю.Е., Нардид А.Н. |
 | **Год** | 2026 |
 
 [← К списку работ](../README.md) · [PDF](report.pdf) · [DOCX](report.docx) · [Задание](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_fp)
 
 ## Описание задания и запуск
 
-Семь задач из методички. Каждый модуль запускается из `lab3` отдельно.
+Решены семь задач из методички. Каждый модуль можно запустить из `lab3` отдельно.
 
 | Модуль | Задание |
 |---|---|
@@ -41,4 +41,4 @@ done
 python3 -m lab_python_fp.process_data data_demo.json
 ```
 
-`data_demo.json` содержит названия нескольких вакансий из [файла методички](https://github.com/ugapanyuk/BKIT_2021/blob/main/notebooks/fp/files/data_light.json). Для проверки на всём наборе используйте `python3 -m lab_python_fp.process_data data_light.json`. Полный файл загружается по ссылке из методички и уже лежит в локальной папке `lab3` на учебном компьютере.
+`data_demo.json` содержит названия нескольких вакансий из [файла методички](https://github.com/ugapanyuk/BKIT_2021/blob/main/notebooks/fp/files/data_light.json). Для проверки на всём наборе используйте `python3 -m lab_python_fp.process_data data_light.json`. Я скачал полный файл по ссылке из методички в локальную папку lab3 и проверил на нём программу.
